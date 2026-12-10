@@ -644,3 +644,7 @@ them and the MCAD library (LGPL 2.1), each with its licence; the app
 build copies them from the reference app, and MCAD is not part of this
 repository. Some test designs and data in `tests/oracle` come from the
 reference release's examples, dedicated to the public domain (CC0).
+
+## Made by
+
+Code2Form is built by [ET Technology Consulting](https://www.et-technology-consulting.com/en), an AI and software consultancy for SMEs in Haute-Savoie and around Geneva. More about the app on its [Code2Form page](https://www.et-technology-consulting.com/en/tools/code2form).
